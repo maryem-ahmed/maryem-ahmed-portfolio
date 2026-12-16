@@ -16,13 +16,13 @@ export default function Home() {
       <Hero />
 
       <KeffiyehDivider />
+      <Projects />
+
+      <KeffiyehDivider />
       <AILab />
 
       <KeffiyehDivider />
       <Skills />
-
-      <KeffiyehDivider />
-      <Projects />
 
       <KeffiyehDivider />
       <Timeline />
@@ -36,14 +36,14 @@ export default function Home() {
       <KeffiyehDivider />
       <Contact />
 
+      <BackToTop />
+
       <footer className="mt-20 border-t border-border pt-8 text-center">
         <p className="text-sm text-muted-foreground">
           © {new Date().getFullYear()} {personal.name}
         </p>
         <p className="mt-1 text-xs text-muted-foreground/70">AI Engineer · Cairo, Egypt</p>
       </footer>
-
-      <BackToTop />
     </main>
   );
 }
